@@ -1,6 +1,3 @@
-*
-!Dockerfile
-!server.py
-!tools.py
-!schedule.json
-!requirements.txt
+.venv
+__pycache__
+*.pyc
