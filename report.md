@@ -63,6 +63,8 @@ content-length: 334
 
 ### tools/call
 
+У `ping` в `inputSchema` нет параметров, поэтому передаю `arguments: {}`.
+
 ```bash
 curl -si http://127.0.0.1:8000/mcp \
     -H 'Content-Type: application/json' \
