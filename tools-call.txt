@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+date: Tue, 22 Dec 2026 19:13:39 GMT
+server: uvicorn
+content-type: application/json
+content-length: 131
+
+{"jsonrpc":"2.0","id":3,"result":{"content":[{"text":"pong","type":"text"}],"isError":false,"structuredContent":{"result":"pong"}}}

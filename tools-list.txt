@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+date: Tue, 22 Dec 2026 19:13:12 GMT
+server: uvicorn
+content-type: application/json
+content-length: 334
+
+{"jsonrpc":"2.0","id":2,"result":{"tools":[{"description":"Проверить связь с сервером","inputSchema":{"properties":{},"type":"object","title":"pingArguments"},"name":"ping","outputSchema":{"properties":{"result":{"title":"Result","type":"string"}},"required":["result"],"type":"object","title":"pingOutput"}}]}}
